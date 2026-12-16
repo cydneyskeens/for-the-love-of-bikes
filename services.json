@@ -1,0 +1,70 @@
+[
+  {
+    "id": "coaching",
+    "title": "Private MTB coaching",
+    "tag": "Build skills",
+    "duration": "2 hours",
+    "price": 160,
+    "unit": "session",
+    "desc": "Find your flow, master the fundamentals and tackle the trail features that have been holding you back.",
+    "long": "A personalized session built around where you are today and where you want to go. Work on body position, braking, cornering, line choice or technical progression with focused feedback and a pace that suits you.",
+    "points": [
+      "One-on-one assessment and tailored practice",
+      "Fundamentals or technical progression",
+      "Practical feedback and next steps"
+    ],
+    "image": "https://fortheloveofbikes.com/wp-content/uploads/elementor/thumbs/Brenda-pv3ni7jf40x3v3wfi842hj3429e7qyojpe9ynf01pc.jpeg",
+    "alt": "Brenda with her mountain bike on a wooded trail"
+  },
+  {
+    "id": "guided-rides",
+    "title": "Guided trail adventures",
+    "tag": "Explore more",
+    "duration": "Half day",
+    "price": 350,
+    "unit": "group",
+    "desc": "Discover new trails with a guide who adapts the route to your ability, interests and goals.",
+    "long": "Spend more time enjoying the ride and less time figuring out where to go. Discuss your group\u2019s experience, preferences and trail conditions before setting out on an adventure suited to your abilities.",
+    "points": [
+      "Route planning and trail orientation",
+      "A pace matched to the group",
+      "Time to explore and enjoy the outdoors"
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "id": "clinics",
+    "title": "Clinics & workshops",
+    "tag": "Ride together",
+    "duration": "3\u20134 hours",
+    "price": 125,
+    "unit": "person",
+    "desc": "Learn alongside other riders, develop real skills and celebrate the wins together.",
+    "long": "Small-group learning with a supportive atmosphere. Work through progressive skills sessions, trail application and shared feedback while connecting with other riders.",
+    "points": [
+      "Progressive skills practice",
+      "Supportive small-group learning",
+      "Trail application and community"
+    ],
+    "image": "https://fortheloveofbikes.com/wp-content/uploads/20240811_115448-768x1024.jpg",
+    "alt": "For the Love of Bikes participants gathered outdoors"
+  },
+  {
+    "id": "ski",
+    "title": "Ski instruction",
+    "tag": "Winter season",
+    "duration": "By arrangement",
+    "price": null,
+    "unit": "",
+    "desc": "Take the same confidence and love of movement to the snow with personalized winter instruction.",
+    "long": "Brenda teaches skiing in winter. This concept page introduces her winter experience; specific lessons, resort arrangements, prices and availability must be confirmed before launch.",
+    "points": [
+      "Personalized skill progression",
+      "Confidence-building approach",
+      "Instruction through authorized arrangements"
+    ],
+    "image": "",
+    "alt": ""
+  }
+]
